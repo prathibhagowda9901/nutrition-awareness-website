@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Nutrition and Health Awareness</title>
+<meta name="description" content="Simple, trusted nutrition facts for our community.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Noto+Sans:wght@400;600&family=Noto+Sans+Kannada:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span data-en="Nutrition &amp; Health Awareness" data-kn="ಪೌಷ್ಟಿಕಾಂಶ ಮತ್ತು ಆರೋಗ್ಯ ಜಾಗೃತಿ">Nutrition &amp; Health Awareness</span></a>
+    <button id="lang" class="lang" type="button" aria-label="Change language">ಕನ್ನಡ</button>
+  </div>
+  <nav class="wrap" aria-label="Main"><a href="index.html" aria-current="page"><span data-en="Home" data-kn="ಮುಖಪುಟ">Home</span></a><a href="learn.html"><span data-en="Learn" data-kn="ಕಲಿಯಿರಿ">Learn</span></a><a href="myths.html"><span data-en="Myth vs Fact" data-kn="ಮಿಥ್ಯೆ ಮತ್ತು ಸತ್ಯ">Myth vs Fact</span></a><a href="videos.html"><span data-en="Videos" data-kn="ವಿಡಿಯೋಗಳು">Videos</span></a><a href="survey.html"><span data-en="Survey" data-kn="ಸಮೀಕ್ಷೆ">Survey</span></a><a href="feedback.html"><span data-en="Feedback" data-kn="ಅಭಿಪ್ರಾಯ">Feedback</span></a><a href="about.html"><span data-en="About" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</span></a></nav>
+</header>
+<main id="main">
+
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1 data-en="What’s on your plate?" data-kn="ನಿಮ್ಮ ತಟ್ಟೆಯಲ್ಲಿ ಏನಿದೆ?">What’s on your plate?</h1>
+    <p class="lead" data-en="Simple, trusted nutrition facts for our community, and a short survey to help us understand what people know." data-kn="ನಮ್ಮ ಸಮುದಾಯಕ್ಕಾಗಿ ಸರಳ, ವಿಶ್ವಾಸಾರ್ಹ ಪೌಷ್ಟಿಕಾಂಶ ಮಾಹಿತಿ, ಮತ್ತು ಜನರಿಗೆ ಏನು ತಿಳಿದಿದೆ ಎಂದು ಅರಿಯಲು ಒಂದು ಚಿಕ್ಕ ಸಮೀಕ್ಷೆ.">Simple, trusted nutrition facts for our community, and a short survey to help us understand what people know.</p>
+    <p class="actions">
+      <a class="btn primary" href="survey.html"><span data-en="Take the survey" data-kn="ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿ">Take the survey</span></a>
+      <a class="btn" href="learn.html"><span data-en="Learn the basics" data-kn="ಮೂಲ ವಿಷಯಗಳನ್ನು ಕಲಿಯಿರಿ">Learn the basics</span></a>
+    </p>
+  </div>
+  <div class="plate-box">
+    <svg id="plate" viewBox="0 0 320 320" role="img" aria-label="A balanced plate: half vegetables and fruit, a quarter whole grains, a quarter dal and protein">
+  <circle cx="160" cy="160" r="152" fill="#fff" stroke="#14261C" stroke-width="3"/>
+  <circle cx="160" cy="160" r="128" fill="#EEF2E8"/>
+  <path class="seg" data-seg="veg" tabindex="0" role="button" aria-label="Vegetables and fruit" d="M160 160 L160 36 A124 124 0 0 0 160 284 Z" fill="#2F7D4B"/>
+  <path class="seg" data-seg="grain" tabindex="0" role="button" aria-label="Whole grains" d="M160 160 L160 36 A124 124 0 0 1 284 160 Z" fill="#F0B23E"/>
+  <path class="seg" data-seg="protein" tabindex="0" role="button" aria-label="Dal, pulses and protein" d="M160 160 L284 160 A124 124 0 0 1 160 284 Z" fill="#B8432B"/>
+  <g font-family="Bricolage Grotesque, Noto Sans, sans-serif" font-weight="800" font-size="17" text-anchor="middle" pointer-events="none">
+    <text x="92" y="158" fill="#fff" data-en="Vegetables" data-kn="ತರಕಾರಿ">Vegetables</text>
+    <text x="92" y="180" fill="#fff" data-en="and fruit" data-kn="ಮತ್ತು ಹಣ್ಣು">and fruit</text>
+    <text x="226" y="94" fill="#14261C" data-en="Grains" data-kn="ಧಾನ್ಯ">Grains</text>
+    <text x="226" y="232" fill="#fff" data-en="Dal and" data-kn="ಬೇಳೆ ಮತ್ತು">Dal and</text>
+    <text x="226" y="254" fill="#fff" data-en="protein" data-kn="ಪ್ರೋಟೀನ್">protein</text>
+  </g>
+</svg>
+    <p id="plate-info" class="plate-info" aria-live="polite"><span data-en="Tap a part of the plate to see what it means." data-kn="ತಟ್ಟೆಯ ಒಂದು ಭಾಗವನ್ನು ಒತ್ತಿ, ಅದರ ಅರ್ಥ ತಿಳಿಯಿರಿ.">Tap a part of the plate to see what it means.</span></p>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2 data-en="Start here" data-kn="ಇಲ್ಲಿಂದ ಆರಂಭಿಸಿ">Start here</h2>
+  <ul class="paths">
+    <li><a href="learn.html"><strong><span data-en="Learn" data-kn="ಕಲಿಯಿರಿ">Learn</span></strong> <span data-en="Short guides on the balanced plate, food labels, healthy swaps and water." data-kn="ಸಮತೋಲಿತ ತಟ್ಟೆ, ಆಹಾರ ಲೇಬಲ್, ಆರೋಗ್ಯಕರ ಬದಲಾವಣೆಗಳು ಮತ್ತು ನೀರಿನ ಬಗ್ಗೆ ಚಿಕ್ಕ ಮಾರ್ಗದರ್ಶಿಗಳು.">Short guides on the balanced plate, food labels, healthy swaps and water.</span></a></li>
+    <li><a href="myths.html"><strong><span data-en="Myth vs Fact" data-kn="ಮಿಥ್ಯೆ ಮತ್ತು ಸತ್ಯ">Myth vs Fact</span></strong> <span data-en="Eight food beliefs you may have heard, and what is actually true." data-kn="ನೀವು ಕೇಳಿರಬಹುದಾದ ಎಂಟು ಆಹಾರ ನಂಬಿಕೆಗಳು, ಮತ್ತು ನಿಜವಾಗಿ ಯಾವುದು ಸತ್ಯ.">Eight food beliefs you may have heard, and what is actually true.</span></a></li>
+    <li><a href="videos.html"><strong><span data-en="Videos" data-kn="ವಿಡಿಯೋಗಳು">Videos</span></strong> <span data-en="One-minute explainers you can watch on your phone." data-kn="ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ನೋಡಬಹುದಾದ ಒಂದು ನಿಮಿಷದ ವಿವರಣೆಗಳು.">One-minute explainers you can watch on your phone.</span></a></li>
+    <li><a href="survey.html"><strong><span data-en="Survey" data-kn="ಸಮೀಕ್ಷೆ">Survey</span></strong> <span data-en="About 3 minutes. Anonymous. Used only for our college study." data-kn="ಸುಮಾರು 3 ನಿಮಿಷ. ಹೆಸರು ಬೇಡ. ನಮ್ಮ ಕಾಲೇಜು ಅಧ್ಯಯನಕ್ಕೆ ಮಾತ್ರ ಬಳಕೆ.">About 3 minutes. Anonymous. Used only for our college study.</span></a></li>
+  </ul>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p><span data-en="For awareness only. This is not medical advice. Talk to a doctor or dietitian about your own health needs." data-kn="ಇದು ಜಾಗೃತಿಗಾಗಿ ಮಾತ್ರ. ಇದು ವೈದ್ಯಕೀಯ ಸಲಹೆಯಲ್ಲ. ನಿಮ್ಮ ಆರೋಗ್ಯದ ಅಗತ್ಯಗಳ ಬಗ್ಗೆ ವೈದ್ಯರು ಅಥವಾ ಆಹಾರ ತಜ್ಞರೊಂದಿಗೆ ಮಾತನಾಡಿ.">For awareness only. This is not medical advice. Talk to a doctor or dietitian about your own health needs.</span></p>
+    <p>SJC Institute of Technology, Department of CSE, 2026-27</p>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

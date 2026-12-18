@@ -1,0 +1,63 @@
+
+:root{--ink:#14261C;--leaf:#1E5A3A;--leaf2:#2F7D4B;--turmeric:#F0B23E;--chilli:#B8432B;--paper:#F6F8F3;--mist:#E4EBDD;--line:#C9D4C0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans","Noto Sans Kannada",system-ui,sans-serif;font-size:17px;line-height:1.7}
+html[lang="kn"] body{line-height:1.85}
+h1,h2,.brand{font-family:"Bricolage Grotesque","Noto Sans Kannada","Noto Sans",system-ui,sans-serif;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;margin:0 0 .5em}
+h2{font-size:1.6rem;font-weight:800;margin:1.6em 0 .4em}
+p{margin:.6em 0;max-width:66ch}
+a{color:var(--leaf)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:9}
+:focus-visible{outline:3px solid var(--turmeric);outline-offset:3px}
+.top{background:var(--leaf);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}
+.lang{background:var(--turmeric);color:var(--ink);border:0;border-radius:6px;padding:6px 14px;font:600 .95rem "Noto Sans Kannada","Noto Sans",sans-serif;cursor:pointer}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 18px;padding-top:6px;padding-bottom:12px}
+.top nav a{color:#E6F0E4;text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
+.top nav a:hover{border-color:var(--turmeric)}
+.top nav a[aria-current="page"]{color:#fff;border-color:var(--turmeric);font-weight:600}
+.hero{display:grid;gap:32px;padding-top:44px;padding-bottom:44px;align-items:center}
+.lead{font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4em}
+.btn{display:inline-block;padding:12px 20px;border:2px solid var(--leaf);border-radius:8px;text-decoration:none;font-weight:600;color:var(--leaf);background:transparent}
+.btn.primary{background:var(--leaf);color:#fff}
+.btn:hover{background:var(--turmeric);border-color:var(--turmeric);color:var(--ink)}
+.plate-box{max-width:420px;width:100%;justify-self:center}
+#plate{width:100%;height:auto;display:block}
+.seg{cursor:pointer;stroke:#fff;stroke-width:3;transition:opacity .15s}
+.seg:hover,.seg.on{opacity:.85}
+.seg.on{stroke:var(--ink);stroke-width:4}
+.plate-info{min-height:5.5em;margin-top:12px;padding:12px 14px;background:var(--mist);border-left:6px solid var(--leaf);border-radius:4px;font-size:.98rem}
+.block{padding-top:28px;padding-bottom:40px}
+.paths{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.paths li{border-bottom:1px solid var(--line)}
+.paths a{display:block;padding:16px 4px;text-decoration:none;color:var(--ink)}
+.paths a:hover{background:var(--mist)}
+.paths strong{display:block;font-family:"Bricolage Grotesque","Noto Sans Kannada",sans-serif;font-size:1.25rem}
+.article{border-top:1px solid var(--line);padding:6px 0 18px}
+.article h2{margin-top:1em}
+.article ul,.plain{padding-left:1.2em}
+.plain{list-style:none;padding:0}.plain li{padding:2px 0}
+.myth{border-left:6px solid var(--chilli);background:#fff;margin:12px 0;border-radius:4px}
+.myth summary{cursor:pointer;padding:14px 16px;font-weight:600;list-style:none}
+.myth summary::-webkit-details-marker{display:none}
+.myth[open]{border-left-color:var(--leaf2)}
+.myth .fact{margin:0;padding:0 16px 16px;max-width:none}
+.tag{display:inline-block;font-weight:800;color:#fff;background:var(--chilli);border-radius:4px;padding:0 8px;margin-right:6px;font-size:.85rem}
+.fact .tag{background:var(--leaf2)}
+.source{color:#4B5E52;font-size:.92rem;margin-top:2em}
+.videos{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.vcard h2{font-size:1.15rem;margin:.4em 0}
+.frame{position:relative;padding-top:56.25%;background:var(--mist);border-radius:6px;overflow:hidden}
+.frame iframe,.frame div{position:absolute;inset:0;width:100%;height:100%;border:0;display:flex;align-items:center;justify-content:center;color:#4B5E52}
+.formbox iframe{width:100%;min-height:900px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.notice{background:#FFF4D6;border-left:6px solid var(--turmeric);padding:14px 16px;border-radius:4px}
+footer{background:var(--ink);color:#D5E0D2;padding:22px 0;font-size:.92rem}
+footer p{margin:.3em 0}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr .9fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
